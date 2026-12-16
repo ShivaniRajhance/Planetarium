@@ -114,13 +114,10 @@ Most things can be changed in the Inspector without touching code:
 
 ## Credits
 
-- Originally set up from the *Immersive Decision Theater 2* student project template (Bauhaus-Universität Weimar, VR and Visualisation Group, Summer Semester 2026), using [VRSYS Core](https://vrsys.gitbook.io/vrsys).
+- Originally set up from the using [VRSYS Core](https://vrsys.gitbook.io/vrsys).
 - Hand models: Unity **XR Hands** sample (Hand Visualizer).
 - Avatar: created with **MetaPerson Creator** (Avatar SDK).
 - Fonts: [Dancing Script](https://fonts.google.com/specimen/Dancing+Script) and [Quicksand](https://fonts.google.com/specimen/Quicksand), SIL Open Font License (licence files in `Assets/Planetarium/Intro/Fonts`).
-- Planet and star textures: _add the source you downloaded them from_.
-- Developed with AI-assisted coding.
+- Planet and star textures: (https://www.solarsystemscope.com/textures/).
 
-## License
 
-_Choose a licence for your own code (for example MIT) and add it here. Third-party assets keep their own licences._
